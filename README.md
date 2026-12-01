@@ -149,8 +149,8 @@ Formulas are shown as used in the workbook.
 
 ```text
 sales-dashboard-excel/
-├── Sales Analysis - Workbook.xlsx   # Final workbook: cleaned data, PivotTables, dashboard
-├── raw data.csv                     # csv file of raw data
+├── sales-analysis.xlsx              # Final workbook: cleaned data, PivotTables, dashboard
+├── raw-data.csv                     # csv file of raw data
 ├── images/
 │   └── sales-analysis-dashboard.png  # Dashboard screenshot used in this README
 └── README.md
