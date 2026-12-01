@@ -8,7 +8,7 @@ An interactive sales analysis dashboard built entirely in Microsoft Excel. It tu
 
 ## 📊 Dashboard Preview
 
-![Sales Performance Dashboard](images/dashboard-preview.png)
+![Sales Performance Dashboard](images/sales-analysis-dashboard.png)
 
 The dashboard gives managers a single view of how the business is performing, with slicers to explore the data without touching the underlying tables.
 
@@ -152,7 +152,7 @@ sales-dashboard-excel/
 ├── Sales Analysis - Workbook.xlsx   # Final workbook: cleaned data, PivotTables, dashboard
 ├── raw data.csv                     # csv file of raw data
 ├── images/
-│   └── dashboard-preview.png        # Dashboard screenshot used in this README
+│   └── sales-analysis-dashboard.png  # Dashboard screenshot used in this README
 └── README.md
 ```
 
