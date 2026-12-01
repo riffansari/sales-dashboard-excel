@@ -1,4 +1,4 @@
-# Sales Performance Dashboard Excel
+# Sales Performance Dashboard - Excel
 
 An interactive sales analysis dashboard built entirely in Microsoft Excel. It turns four years of order data into a one-screen view of sales, profit, geography, customers and products, with slicers for year, category and state.
 
