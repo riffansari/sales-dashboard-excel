@@ -54,7 +54,7 @@ These figures come straight from the workbook and can be reproduced with the das
 
 | Area | Finding |
 |---|---|
-| **Overall** | **$2.30M** in sales and **$286.4K** in profit, a **12.5%** profit margin, across 9,993 order lines and 793 customers |
+| **Overall** | **$2.30M** in sales and **$286.4K** in profit, a **12.5%** profit margin, across 9,994 order lines and 795 customers |
 | **Growth** | Sales grew **51.5%** from $484.0K in 2014 to $733.2K in 2017, after a 2.8% dip in 2015, then rose 29.5% in 2016 and 20.4% in 2017 |
 | **Seasonality** | **November ($352.5K), December ($325.3K) and September ($307.7K)** are the strongest months and bring in 42.9% of sales. January and February together contribute only 6.7% |
 | **Category** | **Technology** leads with 36.4% of sales and **50.8% of profit** (17.4% margin). **Furniture** brings in 32.3% of sales but only **6.4% of profit** (2.5% margin) |
